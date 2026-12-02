@@ -39,7 +39,7 @@ export default function App() {
   return (
     <div style={{ width: '100vw', height: '100vh', display: 'flex', flexDirection: 'column', margin: 0, padding: 0 }}>
       <div style={{ padding: '13px', background: '#858fd8', color: 'white', fontSize: '15px', fontWeight: 'bold' }}>
-        Mr.Kyaw - KPG Immigration Sheet : ပြောင်းဝင်/ပြောင်းထွက် 
+        Mr.Kyaw - KPG Immigration Sheet : သေဆုံးစာရင်း
       </div>
       <iframe
         src="https://docs.google.com/spreadsheets/d/1_6AnuJ08wMM6H9VkhyqR3QlspIIYhMc92ph1UaLII2c/edit?usp=sharing&rm=embedded"
